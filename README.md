@@ -1,2 +1,2 @@
-# Api-REST-Basica-Mobile
+# Api-REST Básica
 Projeto Academico
